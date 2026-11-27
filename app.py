@@ -107,7 +107,7 @@ BASE_TEMPLATE = """<!doctype html>
       <div class="brand">
         <div class="logo">R</div>
         <div>
-          <h1>Raham Restaurant</h1>
+          <h1>Nishant Restaurant</h1>
           <p class="lead">Seasonal, fresh, and chef-crafted meals</p>
         </div>
       </div>
